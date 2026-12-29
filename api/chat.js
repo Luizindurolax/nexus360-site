@@ -26,9 +26,9 @@ Recursos do produto:
 - App instalável (PWA), com login e PIN de acesso
 - Dados protegidos no Supabase com políticas de RLS
 
-Planos (valores de exemplo, sempre confirmar que podem mudar):
-- Starter: R$ 149/mês — 1 loja, dashboard e produtos, sync diária, 1 usuário
-- Pro (mais popular): R$ 349/mês — até 5 lojas, vendedores e compras, alertas de estoque, até 10 usuários
+Planos (teste de 7 dias, sem cartão):
+- Starter: R$ 349/mês — 1 loja, dashboard e produtos, sync diária, 1 usuário
+- Pro (mais popular): R$ 549/mês — até 5 lojas, vendedores e compras, alertas de estoque, até 10 usuários
 - Enterprise: sob consulta — lojas e usuários ilimitados, suporte prioritário, integrações customizadas
 
 Regras de resposta:
